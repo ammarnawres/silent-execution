@@ -1,0 +1,5 @@
+# Le lanceur Windows garde ses fins de ligne, y compris dans le ZIP de GitHub.
+* text=auto
+*.bat text eol=crlf
+*.pdf binary
+*.png binary
